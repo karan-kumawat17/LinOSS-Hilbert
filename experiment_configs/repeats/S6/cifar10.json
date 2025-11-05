@@ -1,0 +1,30 @@
+{
+    "data_dir": "data_dir",
+    "output_parent_dir": "",
+    "use_presplit": true,
+    "dataset_name": "cifar10",
+    "output_step": 1,
+    "metric": "accuracy",
+    "scale": 0,
+    "classification": true,
+    "include_time": false,
+    "time": "False",
+    "T": 1.0,
+    "dt0": null,
+    "model_name": "S6",
+    "stepsize": 0.1,
+    "logsig_depth": 3,
+    "num_blocks": 4,
+    "ssm_blocks": 128,
+    "ssm_dim": 64,
+    "drop_rate": 0.1,
+    "hidden_dim": 256,
+    "num_steps": 1000,
+    "print_steps": 500,
+    "lr": 0.0001,
+    "lr_scheduler": "lambda lr: lr",
+    "batch_size": 32,
+    "seeds": [
+        2345
+    ]
+}
